@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Michelle's Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="home">
+    <div class="background-decor">
+      <div class="decor decor--star" style="--x: 10%; --y: 20%; --s: 0.9;"></div>
+      <div class="decor decor--star" style="--x: 85%; --y: 15%; --s: 0.7;"></div>
+      <div class="decor decor--moon" style="--x: 12%; --y: 60%; --s: 1.1;"></div>
+      <div class="decor decor--leaf" style="--x: 80%; --y: 78%; --s: 0.9;"></div>
+      <div class="decor decor--star" style="--x: 22%; --y: 78%; --s: 0.65;"></div>
+    </div>
+
+    <div class="card-wrapper">
+      <button class="flip-card" id="flipCard" aria-label="Click to know more about me">
+        <div class="card">
+          <div class="card__face card__face--front">
+            <div class="avatar" aria-hidden="true">
+              <!-- Replace with your picture -->
+              <img src="images/websitePic.jpeg" alt="my pic :)" />
+            </div>
+            <div class="headline">
+              <h1>Hi, I’m Michelle</h1>
+              <p class="subhead">Click to know more about me!</p>
+            </div>
+          </div>
+          <div class="card__face card__face--back">
+            <div class="back-content">
+              <h2>About me</h2>
+              <p>I’m an Electrical Engineering student who loves learning new tech, and building things.</p>
+              <ul>
+                <li> Favorite concentration at the moment: Embedded Computing</li>
+                <li> Goal: Build thoughtful user experiences</li>
+                <li> Fun fact: I love running even though I have pretty bad ankles :(</li>
+                <li> I also love rollerblading and playing Brawl Stars!</li>
+              </ul>
+              <p class="hint">Click again to flip back.</p>
+            </div>
+          </div>
+        </div>
+      </button>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <div class="chevrons"></div>
+      <span>Scroll down</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="experience">
+      <div class="section__inner">
+        <h2>Experience</h2>
+        <p>Here are a few things I’ve worked on recently.</p>
+        <div class="cards">
+          <article class="info-card">
+            <h3>Software Engineering Intern</h3>
+            <p class="meta">Summer 2025 • Microsoft</p>
+            <ul>
+              <li>Designed and implemented an end-to-end automated monitoring pipeline with anomaly detection and real-time 
+                  alerting, reducing incident detection time from hours to minutes. </li>
+              <li>Applied machine learning techniques for time-series data analysis to proactively identify anomalies and improve 
+                  system reliability. </li>
+            </ul>
+          </article>
+          <article class="info-card">
+            <h3>Explore Intern</h3>
+            <p class="meta">Summer 2024 • Microsoft</p>
+            <ul>
+              <li>Collaborated with a team to design and deploy a new feature for the Xbox platform, doing both PM and Software Engineerig! </li>
+              <li>Had lots of fun in intern events (and eating lots lol)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="clubs">
+      <div class="section__inner">
+        <h2>Clubs &amp; Activities</h2>
+        <p>Some of the teams I enjoy being part of.</p>
+        <div class="cards">
+          <article class="info-card">
+            <h3>Panther Robotics</h3>
+            <p class="meta">2025 – Present</p>
+            <ul>
+              <li>Currently working on the system design for an autonomous rover that will
+                compete in the 2026 NASA Lunabotics Competition. </li>
+            </ul>
+          </article>
+          <article class="info-card">
+            <h3>Society of Women Engineers</h3>
+            <p class="meta">2022 – 2023</p>
+            <ul>
+              <li>Organized workshops and mentorship meetups.</li>
+              <li>As part of the e-board, I assisted in finance duties.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with ❤️ by Michelle • Built with HTML/CSS/JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
